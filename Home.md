@@ -1,1 +1,13 @@
-Welcome to the windows-server wiki!
+
+**Discente:** Mylenna Samyra Brito Rodrigues
+
+**Docente:** PH
+
+**Curso:** Bacharelado em Ciência da Computação
+
+
+***
+
+# Configuração Windows Server
+
+## Requisitos necessários
